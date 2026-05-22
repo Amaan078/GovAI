@@ -1,0 +1,452 @@
+[
+  {
+    "id": "45",
+    "name": "Ryan Howard",
+    "description": "The walk signal is not turning green for pedestrians on the busy avenue.",
+    "priority": "Medium",
+    "department": "Infrastructure",
+    "summary": "Malfunctioning crosswalk signal.",
+    "createdAt": "2026-05-13T17:32:48.818Z",
+    "status": "Open"
+  },
+  {
+    "id": "31",
+    "name": "Toby Flenderson",
+    "description": "A car hit a fire hydrant and water is blasting everywhere.",
+    "priority": "High",
+    "department": "Infrastructure",
+    "summary": "Fire hydrant spraying water.",
+    "createdAt": "2026-05-13T06:06:48.295Z",
+    "status": "Open"
+  },
+  {
+    "id": "32",
+    "name": "Toby Flenderson",
+    "description": "Masked man holding up the cashier at the local gas station.",
+    "priority": "Critical",
+    "department": "Public Safety",
+    "summary": "Armed robbery at gas station.",
+    "createdAt": "2026-05-12T13:11:55.883Z",
+    "status": "In Progress"
+  },
+  {
+    "id": "12",
+    "name": "Alice Smith",
+    "description": "The chains on the toddler swing are completely rusted and broken.",
+    "priority": "Low",
+    "department": "Infrastructure",
+    "summary": "Broken park swing.",
+    "createdAt": "2026-05-12T07:57:03.030Z",
+    "status": "In Progress"
+  },
+  {
+    "id": "35",
+    "name": "Ryan Howard",
+    "description": "Witnessed someone dropping off dozens of ballots at a drop box.",
+    "priority": "Medium",
+    "department": "General Administration",
+    "summary": "Voter fraud allegation.",
+    "createdAt": "2026-05-11T18:41:01.769Z",
+    "status": "Open"
+  },
+  {
+    "id": "34",
+    "name": "Phyllis Vance",
+    "description": "Multiple people held inside the bank by armed suspects.",
+    "priority": "Critical",
+    "department": "Public Safety",
+    "summary": "Hostage situation reported.",
+    "createdAt": "2026-05-11T18:22:57.180Z",
+    "status": "Open"
+  },
+  {
+    "id": "37",
+    "name": "Sarah Connor",
+    "description": "Wait times exceed 12 hours at the main public hospital ER.",
+    "priority": "High",
+    "department": "Healthcare",
+    "summary": "Overcrowded hospital ER.",
+    "createdAt": "2026-05-11T17:33:28.065Z",
+    "status": "Open"
+  },
+  {
+    "id": "25",
+    "name": "Alice Smith",
+    "description": "Leaves are blocking the storm drain grate, causing large puddles.",
+    "priority": "Low",
+    "department": "Sanitation",
+    "summary": "Clogged storm drain.",
+    "createdAt": "2026-05-11T16:33:27.858Z",
+    "status": "Open"
+  },
+  {
+    "id": "8",
+    "name": "Sarah Connor",
+    "description": "Friendly stray cat wandering around the neighborhood.",
+    "priority": "Low",
+    "department": "General Administration",
+    "summary": "Lost cat wandering.",
+    "createdAt": "2026-05-11T12:35:43.918Z",
+    "status": "Resolved"
+  },
+  {
+    "id": "10",
+    "name": "Michael Scott",
+    "description": "Someone spray painted tags all over the newly installed park benches.",
+    "priority": "Low",
+    "department": "General Administration",
+    "summary": "Graffiti on park bench.",
+    "createdAt": "2026-05-11T06:36:25.232Z",
+    "status": "In Progress"
+  },
+  {
+    "id": "15",
+    "name": "Meredith Palmer",
+    "description": "Our whole street was skipped for garbage day yesterday.",
+    "priority": "Low",
+    "department": "Sanitation",
+    "summary": "Missed garbage collection.",
+    "createdAt": "2026-05-10T16:35:39.912Z",
+    "status": "In Progress"
+  },
+  {
+    "id": "23",
+    "name": "Toby Flenderson",
+    "description": "Geyser of water shooting up from the street, flooding the road.",
+    "priority": "High",
+    "department": "Infrastructure",
+    "summary": "Water main break.",
+    "createdAt": "2026-05-10T06:59:48.040Z",
+    "status": "Open"
+  },
+  {
+    "id": "24",
+    "name": "Toby Flenderson",
+    "description": "The storm drains are blocked and the street is under 2 feet of water.",
+    "priority": "Medium",
+    "department": "Sanitation",
+    "summary": "Flooded street after rain.",
+    "createdAt": "2026-05-10T06:40:59.200Z",
+    "status": "Open"
+  },
+  {
+    "id": "20",
+    "name": "Meredith Palmer",
+    "description": "The tap water smells heavily of bleach and sulfur.",
+    "priority": "High",
+    "department": "Sanitation",
+    "summary": "Strange odor in drinking water.",
+    "createdAt": "2026-05-09T21:29:54.086Z",
+    "status": "In Progress"
+  },
+  {
+    "id": "11",
+    "name": "Pam Beesly",
+    "description": "Playground slide was smashed and has sharp edges exposed.",
+    "priority": "Medium",
+    "department": "Infrastructure",
+    "summary": "Vandalized playground equipment.",
+    "createdAt": "2026-05-09T18:02:06.996Z",
+    "status": "In Progress"
+  },
+  {
+    "id": "33",
+    "name": "Toby Flenderson",
+    "description": "Unattended briefcase left at the main bus terminal.",
+    "priority": "Critical",
+    "department": "Public Safety",
+    "summary": "Suspicious package at transit hub.",
+    "createdAt": "2026-05-09T10:31:32.947Z",
+    "status": "Resolved"
+  },
+  {
+    "id": "14",
+    "name": "Oscar Martinez",
+    "description": "Roots are causing a tripping hazard on the public sidewalk.",
+    "priority": "Low",
+    "department": "Infrastructure",
+    "summary": "Tree root breaking sidewalk.",
+    "createdAt": "2026-05-08T23:05:43.550Z",
+    "status": "Resolved"
+  },
+  {
+    "id": "41",
+    "name": "Roy Anderson",
+    "description": "Car left on the narrow shoulder of the highway creating a hazard.",
+    "priority": "Medium",
+    "department": "Public Safety",
+    "summary": "Abandoned vehicle on highway.",
+    "createdAt": "2026-05-08T03:32:47.407Z",
+    "status": "Resolved"
+  },
+  {
+    "id": "6",
+    "name": "Pam Beesly",
+    "description": "Live power line fell in my backyard during the storm. Extremely dangerous.",
+    "priority": "Critical",
+    "department": "Public Safety",
+    "summary": "Downed power line in backyard.",
+    "createdAt": "2026-05-08T00:43:51.691Z",
+    "status": "Resolved"
+  },
+  {
+    "id": "28",
+    "name": "Roy Anderson",
+    "description": "Construction crew jackhammering at midnight without a night permit.",
+    "priority": "Medium",
+    "department": "General Administration",
+    "summary": "Construction noise at night.",
+    "createdAt": "2026-05-07T13:10:51.690Z",
+    "status": "In Progress"
+  },
+  {
+    "id": "44",
+    "name": "Kevin Malone",
+    "description": "Black mold covering the walls of the public housing unit, causing asthma.",
+    "priority": "High",
+    "department": "Healthcare",
+    "summary": "Severe mold in public housing.",
+    "createdAt": "2026-05-07T12:47:22.187Z",
+    "status": "In Progress"
+  },
+  {
+    "id": "1",
+    "name": "Dwight Schrute",
+    "description": "There is a small pothole forming on the right lane of main street.",
+    "priority": "Low",
+    "department": "Infrastructure",
+    "summary": "Small pothole on main street.",
+    "createdAt": "2026-05-07T11:26:48.236Z",
+    "status": "Open"
+  },
+  {
+    "id": "38",
+    "name": "Meredith Palmer",
+    "description": "Dozens of people reported sick after eating at the downtown buffet.",
+    "priority": "High",
+    "department": "Healthcare",
+    "summary": "Food poisoning outbreak.",
+    "createdAt": "2026-05-07T08:18:49.907Z",
+    "status": "Open"
+  },
+  {
+    "id": "22",
+    "name": "Michael Scott",
+    "description": "Barely any water pressure in our apartment complex for the last 3 hours.",
+    "priority": "Medium",
+    "department": "Infrastructure",
+    "summary": "No water pressure.",
+    "createdAt": "2026-05-06T22:20:43.074Z",
+    "status": "Open"
+  },
+  {
+    "id": "42",
+    "name": "Alice Smith",
+    "description": "Aggressive raccoons living in the park trash cans attacking people.",
+    "priority": "Low",
+    "department": "General Administration",
+    "summary": "Raccoons in public trash cans.",
+    "createdAt": "2026-05-06T18:23:42.050Z",
+    "status": "Resolved"
+  },
+  {
+    "id": "4",
+    "name": "Alice Smith",
+    "description": "Streetlight is burnt out in front of my house.",
+    "priority": "Low",
+    "department": "Public Safety",
+    "summary": "Broken streetlight.",
+    "createdAt": "2026-05-06T03:16:13.777Z",
+    "status": "Resolved"
+  },
+  {
+    "id": "9",
+    "name": "Phyllis Vance",
+    "description": "The stop sign at the corner was knocked down overnight.",
+    "priority": "High",
+    "department": "Infrastructure",
+    "summary": "Missing stop sign.",
+    "createdAt": "2026-05-05T23:32:41.392Z",
+    "status": "Open"
+  },
+  {
+    "id": "2",
+    "name": "Ryan Howard",
+    "description": "Multiple cars have blown tires on a deep pothole near the highway exit.",
+    "priority": "Medium",
+    "department": "Infrastructure",
+    "summary": "Deep pothole damaging cars.",
+    "createdAt": "2026-05-05T20:40:40.481Z",
+    "status": "In Progress"
+  },
+  {
+    "id": "27",
+    "name": "Bob Johnson",
+    "description": "Neighbors throwing a massive party with loud music past 2 AM.",
+    "priority": "Low",
+    "department": "Public Safety",
+    "summary": "Noise complaint (loud music).",
+    "createdAt": "2026-05-05T16:05:56.912Z",
+    "status": "Open"
+  },
+  {
+    "id": "36",
+    "name": "Kevin Malone",
+    "description": "Machine #4 at the library polling place keeps freezing.",
+    "priority": "Medium",
+    "department": "General Administration",
+    "summary": "Broken voting machine.",
+    "createdAt": "2026-05-05T04:20:32.408Z",
+    "status": "Open"
+  },
+  {
+    "id": "19",
+    "name": "Sarah Connor",
+    "description": "Workers exposed to unknown toxic chemicals, need immediate emergency medical response.",
+    "priority": "Critical",
+    "department": "Healthcare",
+    "summary": "Chemical spill at factory.",
+    "createdAt": "2026-05-04T22:17:05.499Z",
+    "status": "Open"
+  },
+  {
+    "id": "40",
+    "name": "Alice Smith",
+    "description": "Someone parked a rusty car blocking my driveway 3 days ago.",
+    "priority": "Low",
+    "department": "Public Safety",
+    "summary": "Abandoned vehicle blocking driveway.",
+    "createdAt": "2026-05-04T12:14:17.737Z",
+    "status": "Open"
+  },
+  {
+    "id": "17",
+    "name": "Darryl Philbin",
+    "description": "Someone dumped 20 old tires in the alleyway behind the shops.",
+    "priority": "Medium",
+    "department": "Sanitation",
+    "summary": "Illegal dumping of tires.",
+    "createdAt": "2026-05-04T10:15:27.064Z",
+    "status": "Resolved"
+  },
+  {
+    "id": "21",
+    "name": "Pam Beesly",
+    "description": "Water is coming out completely brown from all faucets in the building.",
+    "priority": "High",
+    "department": "Sanitation",
+    "summary": "Brown tap water.",
+    "createdAt": "2026-05-04T04:30:04.467Z",
+    "status": "Resolved"
+  },
+  {
+    "id": "18",
+    "name": "Kelly Kapoor",
+    "description": "Barrels leaking green sludge dumped in the forest reserve.",
+    "priority": "Critical",
+    "department": "Sanitation",
+    "summary": "Illegal dumping of toxic chemicals.",
+    "createdAt": "2026-05-03T18:56:14.430Z",
+    "status": "In Progress"
+  },
+  {
+    "id": "39",
+    "name": "Sarah Connor",
+    "description": "The restrooms at the public park are completely destroyed and unsanitary.",
+    "priority": "Low",
+    "department": "Sanitation",
+    "summary": "Unsanitary public restroom.",
+    "createdAt": "2026-05-03T08:39:41.250Z",
+    "status": "Resolved"
+  },
+  {
+    "id": "16",
+    "name": "Pam Beesly",
+    "description": "The public dumpster at the beach is overflowing and attracting seagulls.",
+    "priority": "Low",
+    "department": "Sanitation",
+    "summary": "Dumpster overflowing.",
+    "createdAt": "2026-05-02T14:32:42.088Z",
+    "status": "In Progress"
+  },
+  {
+    "id": "43",
+    "name": "Kelly Kapoor",
+    "description": "Large black bear wandering through backyards near the woods.",
+    "priority": "High",
+    "department": "Public Safety",
+    "summary": "Bear sighted in neighborhood.",
+    "createdAt": "2026-05-02T05:24:40.443Z",
+    "status": "In Progress"
+  },
+  {
+    "id": "13",
+    "name": "Phyllis Vance",
+    "description": "Large branch blocking the left lane of the suburban road.",
+    "priority": "Medium",
+    "department": "Infrastructure",
+    "summary": "Tree branch fell on road.",
+    "createdAt": "2026-05-01T14:43:11.023Z",
+    "status": "Resolved"
+  },
+  {
+    "id": "26",
+    "name": "Pam Beesly",
+    "description": "There is a dead deer on the side of the highway.",
+    "priority": "Low",
+    "department": "Sanitation",
+    "summary": "Dead animal on road.",
+    "createdAt": "2026-05-01T12:47:09.089Z",
+    "status": "Open"
+  },
+  {
+    "id": "29",
+    "name": "Darryl Philbin",
+    "description": "Neighbor is building a massive two-story extension right on the property line.",
+    "priority": "Low",
+    "department": "General Administration",
+    "summary": "Building without permits.",
+    "createdAt": "2026-05-01T09:46:02.713Z",
+    "status": "Resolved"
+  },
+  {
+    "id": "5",
+    "name": "Bob Johnson",
+    "description": "Traffic lights at 4th and King are malfunctioning and flashing red all ways.",
+    "priority": "Medium",
+    "department": "Infrastructure",
+    "summary": "Intersection lights flashing red.",
+    "createdAt": "2026-05-01T05:44:58.368Z",
+    "status": "Resolved"
+  },
+  {
+    "id": "3",
+    "name": "Kelly Kapoor",
+    "description": "A massive sinkhole is expanding in the middle of downtown, swallowing the road.",
+    "priority": "Critical",
+    "department": "Infrastructure",
+    "summary": "Massive sinkhole opening up.",
+    "createdAt": "2026-04-30T21:39:53.610Z",
+    "status": "In Progress"
+  },
+  {
+    "id": "7",
+    "name": "Alice Smith",
+    "description": "A pack of stray dogs is roaming near the elementary school aggressively.",
+    "priority": "High",
+    "department": "Public Safety",
+    "summary": "Stray dog pack near school.",
+    "createdAt": "2026-04-30T20:00:47.262Z",
+    "status": "Resolved"
+  },
+  {
+    "id": "30",
+    "name": "Creed Bratton",
+    "description": "Overwhelming smell of natural gas coming from the apartment below.",
+    "priority": "Critical",
+    "department": "Public Safety",
+    "summary": "Suspected gas leak.",
+    "createdAt": "2026-04-30T15:14:53.691Z",
+    "status": "In Progress"
+  }
+]
